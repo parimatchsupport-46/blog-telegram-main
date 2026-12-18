@@ -2,7 +2,7 @@
 // CONFIG: Replace this URL with your Telegram channel link
 // Example: "https://t.me/my_support_channel"
 // =========================================================
-const TELEGRAM_CHANNEL_URL = "https://t.me/+03AD3azJG15kZjQ1";
+const TELEGRAM_CHANNEL_URL = "https://t.me/+6AM-x07ifXpiYTU1";
 
 document.addEventListener("DOMContentLoaded", () => {
   const cards = Array.from(document.querySelectorAll(".topic-card"));
