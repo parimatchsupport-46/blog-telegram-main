@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#080808" />
+  <meta name="color-scheme" content="dark" />
+  <title>Help Center — Support &amp; Telegram</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="hero">
+      <div class="hero-top">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 13a8 8 0 0 1 16 0" />
+            <rect x="3" y="12.5" width="4" height="6" rx="1.6" />
+            <rect x="17" y="12.5" width="4" height="6" rx="1.6" />
+            <path d="M20 18.5v.5a2.5 2.5 0 0 1-2.5 2.5H14" />
+          </svg>
+        </div>
+        <span class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          Support Active
+        </span>
+      </div>
+
+      <h1 class="hero-title">Help Center</h1>
+      <p class="hero-subtitle">
+        Quick, simple details for deposit, withdrawal, email verification, and account problems.
+      </p>
+    </header>
+
+    <!-- Main Content -->
+    <main class="content">
+      <div class="section-head">
+        <h2 class="section-title">Support Topics</h2>
+        <button
+          type="button"
+          class="toggle-all-btn"
+          id="toggleAllBtn"
+          aria-pressed="false"
+        >
+          Expand all
+        </button>
+      </div>
+
+      <!-- 4 Help Topic Accordion Cards -->
+      <section class="topic-list" aria-label="Help topics">
+        <!-- 1. Deposit -->
+        <article class="topic-card" data-topic="deposit" id="deposit">
+          <button
+            type="button"
+            class="topic-trigger"
+            id="btn-deposit"
+            aria-expanded="false"
+            aria-controls="panel-deposit"
+          >
+            <span class="topic-icon topic-icon--deposit" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 4v10.5" />
+                <path d="M7.5 10.5 12 15l4.5-4.5" />
+                <path d="M4 17v1a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-1" />
+              </svg>
+            </span>
+            <span class="topic-meta">
+              <span class="topic-name">Deposit</span>
+              <span class="topic-summary">How to add balance, timing &amp; proof</span>
+            </span>
+            <span class="topic-chevron" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </span>
+          </button>
+
+          <div
+            class="topic-panel"
+            id="panel-deposit"
+            role="region"
+            aria-labelledby="btn-deposit"
+            aria-hidden="true"
+          >
+            <div class="topic-panel-inner">
+              <div class="chip-row">
+                <span class="info-chip info-chip--deposit">Time: 1–15 min</span>
+                <span class="info-chip info-chip--deposit">Save UTR ID</span>
+              </div>
+              <ul class="detail-list">
+                <li>Open the <strong>Deposit</strong> section and select your payment method (UPI or Bank Transfer).</li>
+                <li>Enter the exact amount and pay carefully using the account details shown on screen.</li>
+                <li>Keep a <strong>payment screenshot</strong> and <strong>UTR / Transaction ID</strong> until funds appear.</li>
+                <li>If balance is not added within <strong>15–30 minutes</strong>, do not pay again—contact support with your receipt.</li>
+              </ul>
+              <a
+                class="inline-help-link"
+                data-telegram-link
+                href="https://t.me/+03AD3azJG15kZjQ1"
+                target="_blank"
+                rel="noopener noreferrer"
+                tabindex="-1"
+              >
+                Deposit delayed? Get help on Telegram
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Withdrawal -->
+        <article class="topic-card" data-topic="withdrawal" id="withdrawal">
+          <button
+            type="button"
+            class="topic-trigger"
+            id="btn-withdrawal"
+            aria-expanded="false"
+            aria-controls="panel-withdrawal"
+          >
+            <span class="topic-icon topic-icon--withdrawal" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 15V4.5" />
+                <path d="M7.5 8.5 12 4l4.5 4.5" />
+                <path d="M4 17v1a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-1" />
+              </svg>
+            </span>
+            <span class="topic-meta">
+              <span class="topic-name">Withdrawal</span>
+              <span class="topic-summary">Cashout steps, limits &amp; processing</span>
+            </span>
+            <span class="topic-chevron" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </span>
+          </button>
+
+          <div
+            class="topic-panel"
+            id="panel-withdrawal"
+            role="region"
+            aria-labelledby="btn-withdrawal"
+            aria-hidden="true"
+          >
+            <div class="topic-panel-inner">
+              <div class="chip-row">
+                <span class="info-chip info-chip--withdrawal">Time: 15 min – 24 hrs</span>
+                <span class="info-chip info-chip--withdrawal">Verify Details</span>
+              </div>
+              <ul class="detail-list">
+                <li>Go to the <strong>Withdraw</strong> tab and enter an amount within the minimum and maximum limit.</li>
+                <li>Double-check your <strong>UPI ID, bank account number, and IFSC code</strong> before confirming.</li>
+                <li>Ensure the bank or UPI holder name matches your registered account name to avoid rejection.</li>
+                <li>Requests are cleared in order—avoid placing multiple requests while one is already pending.</li>
+              </ul>
+              <a
+                class="inline-help-link"
+                data-telegram-link
+                href="https://t.me/+03AD3azJG15kZjQ1"
+                target="_blank"
+                rel="noopener noreferrer"
+                tabindex="-1"
+              >
+                Withdrawal pending? Get help on Telegram
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Email Verification -->
+        <article class="topic-card" data-topic="email" id="email">
+          <button
+            type="button"
+            class="topic-trigger"
+            id="btn-email"
+            aria-expanded="false"
+            aria-controls="panel-email"
+          >
+            <span class="topic-icon topic-icon--email" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="5" width="18" height="14" rx="2.5" />
+                <path d="m4 7 8 5.5L20 7" />
+              </svg>
+            </span>
+            <span class="topic-meta">
+              <span class="topic-name">Email Verification</span>
+              <span class="topic-summary">Verify OTP, link &amp; spam folder check</span>
+            </span>
+            <span class="topic-chevron" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </span>
+          </button>
+
+          <div
+            class="topic-panel"
+            id="panel-email"
+            role="region"
+            aria-labelledby="btn-email"
+            aria-hidden="true"
+          >
+            <div class="topic-panel-inner">
+              <div class="chip-row">
+                <span class="info-chip info-chip--email">OTP valid: 10 min</span>
+                <span class="info-chip info-chip--email">Check Spam</span>
+              </div>
+              <ul class="detail-list">
+                <li>Open <strong>Settings &rarr; Email</strong> and enter a valid, active email address you use daily.</li>
+                <li>Tap <strong>Send OTP / Verify</strong> and check your inbox for the code or confirmation link.</li>
+                <li>If not found, check your <strong>Spam, Junk, or Promotions</strong> folder and wait 1–2 minutes.</li>
+                <li>Verify there is no spelling mistake in your email before requesting a fresh code.</li>
+              </ul>
+              <a
+                class="inline-help-link"
+                data-telegram-link
+                href="https://t.me/+03AD3azJG15kZjQ1"
+                target="_blank"
+                rel="noopener noreferrer"
+                tabindex="-1"
+              >
+                Email not received? Get help on Telegram
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Account Problem -->
+        <article class="topic-card" data-topic="account" id="account">
+          <button
+            type="button"
+            class="topic-trigger"
+            id="btn-account"
+            aria-expanded="false"
+            aria-controls="panel-account"
+          >
+            <span class="topic-icon topic-icon--account" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="10" cy="8" r="3.5" />
+                <path d="M3.5 19.5a6.5 6.5 0 0 1 11.8-3.8" />
+                <path d="M19 9.5v4.5" />
+                <circle cx="19" cy="17.2" r="0.9" fill="currentColor" stroke="none" />
+              </svg>
+            </span>
+            <span class="topic-meta">
+              <span class="topic-name">Account Problem</span>
+              <span class="topic-summary">Login issue, password &amp; locked account</span>
+            </span>
+            <span class="topic-chevron" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </span>
+          </button>
+
+          <div
+            class="topic-panel"
+            id="panel-account"
+            role="region"
+            aria-labelledby="btn-account"
+            aria-hidden="true"
+          >
+            <div class="topic-panel-inner">
+              <div class="chip-row">
+                <span class="info-chip info-chip--account">Login &amp; Password</span>
+                <span class="info-chip info-chip--account">Account Lock</span>
+              </div>
+              <ul class="detail-list">
+                <li><strong>Forgot Password:</strong> Use the <em>Forgot Password</em> link on the login page to reset via email.</li>
+                <li><strong>Login Failed:</strong> Check your internet connection, extra spaces, and Caps Lock before retrying.</li>
+                <li><strong>Locked Account:</strong> Too many wrong attempts can pause access temporarily—wait 30 minutes or contact us.</li>
+                <li><strong>Profile Change:</strong> Keep your registered <strong>User ID</strong> ready when asking to update locked details.</li>
+              </ul>
+              <a
+                class="inline-help-link"
+                data-telegram-link
+                href="https://t.me/+03AD3azJG15kZjQ1"
+                target="_blank"
+                rel="noopener noreferrer"
+                tabindex="-1"
+              >
+                Still locked out? Get help on Telegram
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Join Telegram CTA Card -->
+      <!-- Replace the Telegram link in script.js (TELEGRAM_CHANNEL_URL) or href below -->
+      <section class="telegram-card" id="telegramSection" aria-label="Join Telegram channel">
+        <div class="telegram-card-head">
+          <div class="telegram-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z" />
+            </svg>
+          </div>
+          <div>
+            <h2 class="telegram-title">Need More Help?</h2>
+            <p class="telegram-desc">Join our official Telegram channel for quick updates and support.</p>
+          </div>
+        </div>
+
+        <a
+          class="telegram-btn"
+          id="mainTelegramBtn"
+          data-telegram-link
+          href="https://t.me/+03AD3azJG15kZjQ1"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg class="telegram-btn-logo" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z" />
+          </svg>
+          <span>Join Telegram</span>
+          <svg class="telegram-btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7" />
+            <path d="M8 7h9v9" />
+          </svg>
+        </a>
+
+        <p class="telegram-note">Keep your User ID &amp; screenshot ready for faster help.</p>
+      </section>
+    </main>
+
+    <!-- Footer Safety Note -->
+    <footer class="footer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="4" y="11" width="16" height="9.5" rx="2" />
+        <path d="M8 11V7.5a4 4 0 0 1 8 0V11" />
+      </svg>
+      <span>Never share your password or OTP with anyone.</span>
+    </footer>
+  </div>
+
+  <!-- Floating Join Telegram Button (shown only when main card scrolls out of view) -->
+  <div class="sticky-cta" id="stickyCta" aria-hidden="true">
+    <a
+      class="telegram-btn telegram-btn--sticky"
+      id="stickyTelegramBtn"
+      data-telegram-link
+      href="https://t.me/+03AD3azJG15kZjQ1"
+      target="_blank"
+      rel="noopener noreferrer"
+      tabindex="-1"
+    >
+      <svg class="telegram-btn-logo" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z" />
+      </svg>
+      <span>Join Telegram</span>
+      <svg class="telegram-btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M7 17 17 7" />
+        <path d="M8 7h9v9" />
+      </svg>
+    </a>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
